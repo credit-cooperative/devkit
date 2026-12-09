@@ -5,10 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Common Changelog](https://common-changelog.org/), and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+[1.3.1]: https://github.com/credit-cooperative/devkit/releases/tag/v1.3.1
 [1.3.0]: https://github.com/credit-cooperative/devkit/releases/tag/v1.3.0
 [1.2.0]: https://github.com/credit-cooperative/devkit/releases/tag/v1.2.0
 [1.1.0]: https://github.com/credit-cooperative/devkit/releases/tag/v1.1.0
 [1.0.0]: https://github.com/yourorg/devkit/releases/tag/v1.0.0
+
+## [1.3.1] - 2026-12-09
+
+### Added
+
+- `deployments.ts`: chain names for Tempo (`4217` → `tempo`) and Avalanche Fuji (`43113` → `avalanche_fuji`), so
+  `extract` no longer writes the `chain-<id>` fallback for them.
 
 ## [1.3.0] - 2026-07-02
 
